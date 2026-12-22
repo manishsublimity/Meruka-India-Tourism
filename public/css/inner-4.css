@@ -2841,7 +2841,7 @@ body,div:has(> #mk-frame.in4),#mk-frame.in4{background:#fff !important}
 /* (21 Oct 2026) Contact us: the Plan Your Trip form on the same blue panel as on the home page, so its white text shows */
 #mk-frame#mk-frame.ux.v3.h4.in4 #plan.pz.ct2-plan{background:#336699 !important;padding-top:40px !important;padding-bottom:42px !important;margin-top:24px !important}
 /* (21 Oct 2026, client) inner-page banner: a white gap as tall as the blue line between the picture and the line */
-#mk-frame.in4 .ph2-media{border-bottom:0 !important;box-shadow:0 5px 0 #fff,0 10px 0 var(--mk-blue);margin-bottom:10px}
+#mk-frame.in4 .ph2-media{border-bottom:0 !important;box-shadow:0 4px 0 #fff,0 6px 0 var(--mk-blue);margin-bottom:6px}
 #mk-frame.in4 .tp2-one .tp2-grid{display:grid}
 /* (21 Oct 2026, client) category pages now have the filters on the right: each tour row in two lines —
    name + route, then the nights; the price above the "View Tour" button */
@@ -3040,7 +3040,7 @@ body,div:has(> #mk-frame.in4),#mk-frame.in4{background:#fff !important}
 /* (21 Oct 2026, client's reference image) tour page, version B: the banner with the usual white gap and blue line;
    the breadcrumb above the layout; the heading as a card at the top of the days column, with the home page's
    "Private tour · No sharing" line under the title; the price box beside it */
-#mk-frame#mk-frame.it2 .ph2-media{box-shadow:0 5px 0 #fff,0 10px 0 var(--mk-blue) !important;margin-bottom:10px !important}
+#mk-frame#mk-frame.it2 .ph2-media{box-shadow:0 4px 0 #fff,0 6px 0 var(--mk-blue) !important;margin-bottom:6px !important}
 #mk-frame#mk-frame#mk-frame.it2 > div.it2-cb{margin:0 !important;padding:16px 0 12px !important}
 #mk-frame#mk-frame.it2 .it2-cb .it2-crumbs{padding:0;font-size:12.5px;font-weight:500;color:var(--i2-muted)}
 #mk-frame#mk-frame.it2 .it2-cb .it2-crumbs li+li::before{color:#9aa5b5}
@@ -3844,3 +3844,8 @@ body,div:has(> #mk-frame.in4),#mk-frame.in4{background:#fff !important}
 /* the whole blog card opens its post */
 #mk-frame#mk-frame.in4 .bl-card{position:relative;cursor:pointer}
 #mk-frame#mk-frame.in4 .bl-h a::after{content:'';position:absolute;inset:0;z-index:1}
+
+/* (1 Dec 2026, client remarks) the tour cards: a clearer frame (outline and a soft raised shadow) so the white card stands
+   out from the white section */
+#mk-frame.in4 .mp .pq-slide .pq-card{border-color:#D3DDEA !important;box-shadow:0 1px 2px rgba(20,40,80,.08),0 6px 18px rgba(20,40,80,.12) !important}
+#mk-frame.in4 .mp .pq-slide .pq-card:hover{box-shadow:0 2px 4px rgba(20,40,80,.1),0 12px 28px rgba(18,63,109,.18) !important}

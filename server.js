@@ -17,11 +17,18 @@ app.set('view engine', 'ejs');
 app.set('views', path.join(__dirname, 'views'));
 // (23 Oct 2026, client doc: safety of the website) browser security headers on every response
 app.disable('x-powered-by');
+// (22 Dec 2026, security check) behind the host's own proxy (Nginx, cPanel/Passenger) every visit comes from 127.0.0.1:
+// the visitor's real address is read from the proxy's header — only when the request comes from this machine, so it
+// cannot be faked from outside. The login lock and the enquiry limit then count each visitor, not everyone together.
+app.set('trust proxy', 'loopback');
 app.use((req, res, next) => {
   res.setHeader('X-Content-Type-Options', 'nosniff');
   res.setHeader('X-Frame-Options', 'SAMEORIGIN');
   res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
   res.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=(), payment=()');
+  // (22 Dec 2026) a basic Content-Security-Policy: no other website may frame the pages, no plugins, forms post only
+  // here, no foreign <base>. Scripts, styles and pictures are left as they are (Google Translate, fonts, Analytics).
+  res.setHeader('Content-Security-Policy', "frame-ancestors 'self'; object-src 'none'; base-uri 'self'; form-action 'self'");
   if (req.secure || req.headers['x-forwarded-proto'] === 'https') res.setHeader('Strict-Transport-Security', 'max-age=31536000; includeSubDomains');
   next();
 });

@@ -490,7 +490,7 @@
 
 /* four regions: 20% taller, picture clear at the top, dark only along the bottom */
 #mk-frame.h4 #destinations .h4-head + div{grid-auto-rows:360px !important}
-#mk-frame.h4 #destinations .rg-shade{background:linear-gradient(to top,rgba(6,18,42,.88) 0%,rgba(6,18,42,.55) 20%,rgba(6,18,42,0) 42%) !important}
+#mk-frame.h4 #destinations .rg-shade{background:linear-gradient(to top,rgba(6,18,42,.9) 0,rgba(6,18,42,.72) 130px,rgba(6,18,42,0) 210px) !important}
 #mk-frame.h4 #destinations .rg::before,#mk-frame.h4 #destinations .rg::after{background:none !important}
 #mk-frame.h4 #destinations .rg-img{filter:none !important;opacity:1 !important}
 #mk-frame.h4 #destinations .rg-body{text-shadow:0 1px 3px rgba(0,0,0,.55),0 2px 14px rgba(0,0,0,.45)}
@@ -499,7 +499,7 @@
 /* plan your trip: same space above and below, sits right on the footer */
 #mk-frame.v3.h4 #plan.pz{padding-top:46px !important;padding-bottom:46px !important}
 #mk-frame.v3.h4 #plan.pz + footer.sf,#mk-frame.v3.h4 #plan.pz ~ footer.sf{margin-top:0 !important}
-#mk-frame.h4 #destinations .rg:hover .rg-shade,#mk-frame.h4 #destinations .rg:focus-visible .rg-shade{background:linear-gradient(to top,rgba(6,18,42,.9) 0%,rgba(6,18,42,.6) 22%,rgba(6,18,42,0) 48%) !important}
+#mk-frame.h4 #destinations .rg:hover .rg-shade,#mk-frame.h4 #destinations .rg:focus-visible .rg-shade{background:linear-gradient(to top,rgba(6,18,42,.92) 0,rgba(6,18,42,.78) 140px,rgba(6,18,42,0) 230px) !important}
 
 /* =====================================================================================
    10 Oct: hero heading on two lines at the left edge, bigger; card shadows;
@@ -2239,3 +2239,12 @@ font[style*="vertical-align: inherit"]{background:none !important;box-shadow:non
   #mk-frame#mk-frame#mk-frame.h4 #destinations img[src*="arunachal-losar"]{inset:auto 0 0 0;height:140%;object-position:26% 100% !important}
 }
 @media (max-width:480px){ #mk-frame#mk-frame#mk-frame.h4 .bn-grid.bn-four{gap:8px !important} }
+
+/* (1 Dec 2026, client remarks) the tour cards: a clearer frame (outline and a soft raised shadow) so the white card stands
+   out from the white section, and the words inside a little closer together */
+#mk-frame.h4 .pq-card{border-color:#D3DDEA;box-shadow:0 1px 2px rgba(20,40,80,.08),0 6px 18px rgba(20,40,80,.12)}
+#mk-frame.h4 .pq-card:hover{box-shadow:0 2px 4px rgba(20,40,80,.1),0 12px 28px rgba(18,63,109,.18)}
+#mk-frame.h4 .pq-mid{padding:14px 18px 12px}
+#mk-frame.h4 .pq-nd{margin-top:4px}
+#mk-frame.h4 .pq-stops{margin-top:7px}
+#mk-frame.h4 .pq-desc{margin-top:7px}
